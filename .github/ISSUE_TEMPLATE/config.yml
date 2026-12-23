@@ -1,0 +1,5 @@
+blank_issues_enabled: true
+contact_links:
+  - name: 脆弱性の報告 / Report a vulnerability
+    url: https://github.com/swift-cloudflare/.github/blob/main/SECURITY.md
+    about: 公開の issue に書かないでください。Do not disclose it in a public issue.

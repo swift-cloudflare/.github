@@ -1,0 +1,24 @@
+name: 回避策 / Workaround
+description: 外部の不具合を避ける実装と、外す条件を追跡する
+labels: ["workaround"]
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: 避ける問題
+      description: 再現方法、環境、影響、上流の issue。
+    validations:
+      required: true
+  - type: textarea
+    id: workaround
+    attributes:
+      label: 避け方と該当するコード
+    validations:
+      required: true
+  - type: textarea
+    id: removal
+    attributes:
+      label: 外す条件
+      description: 何が直れば外せるか、どう確かめるか。
+    validations:
+      required: true
